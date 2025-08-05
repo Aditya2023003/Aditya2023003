@@ -3,8 +3,8 @@
 🚀 **Competitive Programmer | iOS Developer | System Design Enthusiast**  
 
 - 🌱 Currently improving my **DSA & iOS development skills**  
-- 💻 Solved **900+ problems** across [LeetCode](https://leetcode.com/u/adi779227/) | [Codeforces](https://codeforces.com/profile/Aadiiigupta)  | [CodeChef](https://www.codechef.com/users/aadiiigupta) 
-- 📱 Building **ReConnect & Furniture_App** in Swift  
+- 💻 Solved **900+ problems** across [LeetCode](#) | [Codeforces](#) | [CodeChef](#)  
+- 📱 Building **Kissan & Grosers** in Swift  
 - ⚡ Fun fact: I love optimizing algorithms and creating clean UIs
 
 ---
@@ -21,12 +21,28 @@
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
+---
+
+### 🚀 Featured Projects
+- [**Grosers**](https://github.com/Aditya2023003/Grosers) - iOS app for getting grocery at your finger tip built with SwiftUI.
+- [**ReConnect**](https://github.com/Aditya2023003/ReConnect) – iOS app for student-mentor communication built with SwiftUI.
+- [**Furniture_App**](https://github.com/Aditya2023003/Furniture_App) – SwiftUI-based furniture shopping app.
+- [**hofteamRam**](https://github.com/Aditya2023003/hofteamRam) – Yoga posture correction using machine learning.
+
+---
+
 ### 📊 GitHub Stats
-
-
+![GitHub Streak](https://streak-stats.demolab.com/?user=Aditya2023003&theme=radical&hide_border=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya2023003&layout=compact&theme=radical)
 
 ---
+
+### ✨ Fun Quote
+> *"Code is like humor. When you have to explain it, it’s bad." – Cory House*
+
+---
+
+
 
 ### 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-raj-70470a1b8/)
